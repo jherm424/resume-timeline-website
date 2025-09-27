@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/deck/Documents/CodingProjects/MySecondProject/**)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh repo create:*)",
+      "Read(//home/deck/Documents/CodingProjects/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
